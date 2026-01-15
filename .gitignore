@@ -1,0 +1,10 @@
+.idea/
+.vscode/
+target/
+*.iml
+*.class
+*.log
+*.war
+*.jar
+.DS_Store
+Thumbs.db
